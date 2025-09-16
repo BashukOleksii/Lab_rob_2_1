@@ -145,6 +145,16 @@ Rectangle::operator string() {
 	return num;
 }
 
+Rectangle Rectangle::operator+(const Rectangle& r2)
+{
+	return Rectangle(a + r2.a, b + r2.b);
+}
+
+Rectangle Rectangle::operator+(int side)
+{
+	return Rectangle(a + side, b + side);
+}
+
 Rectangle::Rectangle(const string& str) {
 	int cPos = str.find("|");
 
@@ -158,6 +168,11 @@ Rectangle::Rectangle(const string& str) {
 	else
 		a = b = 0;
 
+}
+
+Rectangle operator+(int side, const Rectangle& r2)
+{
+	return Rectangle(r2.a + side, r2.b + side);
 }
 
 ostream& operator<<(ostream& out, const Rectangle& r) {

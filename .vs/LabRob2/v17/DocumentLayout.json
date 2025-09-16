@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|solutionrelative:LabRob2\\Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\LabRob2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|solutionrelative:LabRob2\\LabRob2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|solutionrelative:LabRob2\\Rectangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{E47F2FA3-EDEE-47B5-B171-710903D39D66}|LabRob2\\LabRob2.vcxproj|solutionrelative:LabRob2\\Rectangle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,39 +58,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Rectangle.cpp",
               "DocumentMoniker": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.cpp",
               "RelativeDocumentMoniker": "LabRob2\\Rectangle.cpp",
               "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.cpp",
               "RelativeToolTip": "LabRob2\\Rectangle.cpp",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAmwKUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwJMAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-02T08:14:49.973Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Rectangle.h",
               "DocumentMoniker": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.h",
               "RelativeDocumentMoniker": "LabRob2\\Rectangle.h",
               "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.h",
               "RelativeToolTip": "LabRob2\\Rectangle.h",
-              "ViewState": "AgIAABIAAAAAAAAAAAAkwC8AAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-09-02T08:10:51.368Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "LabRob2.cpp",
               "DocumentMoniker": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\LabRob2.cpp",
               "RelativeDocumentMoniker": "LabRob2\\LabRob2.cpp",
               "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\LabRob2.cpp",
               "RelativeToolTip": "LabRob2\\LabRob2.cpp",
-              "ViewState": "AgIAABkAAAAAAAAAAAAmwD0AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwD8AAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-02T08:09:55.113Z",
               "EditorCaption": ""

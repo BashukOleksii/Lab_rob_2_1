@@ -68,4 +68,12 @@ int main() {
 	if (r)
 		cout << "Квадрат" << endl;
 
+
+	Rectangle rectangle1 = r1STR;
+	Rectangle rectangle2(10, 10);
+	
+	cout << "Сума прямокутникiв: " << rectangle1 + rectangle2 << endl;
+	cout << "Число + прямокутник:" << 10 + rectangle1 << endl;
+	cout << "Прямокутник + число " << rectangle1 + 10 << endl;
+
 }

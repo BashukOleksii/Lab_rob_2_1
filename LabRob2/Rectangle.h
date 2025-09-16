@@ -43,6 +43,13 @@ public:
 
 	operator string();
 
+	Rectangle operator+(const Rectangle& r2);
+
+	Rectangle operator+(int side);
+
+	friend Rectangle operator+(int side, const Rectangle& r2);
+
+
 	Rectangle(const string& str);
 
 	friend ostream& operator<<(ostream& out, const Rectangle& r);
