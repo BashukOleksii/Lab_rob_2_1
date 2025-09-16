@@ -62,11 +62,12 @@
               "Title": "Rectangle.cpp",
               "DocumentMoniker": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.cpp",
               "RelativeDocumentMoniker": "LabRob2\\Rectangle.cpp",
-              "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.cpp",
-              "RelativeToolTip": "LabRob2\\Rectangle.cpp",
-              "ViewState": "AgIAAI8AAAAAAAAAAAAswI8AAAAfAAAAAAAAAA==",
+              "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.cpp*",
+              "RelativeToolTip": "LabRob2\\Rectangle.cpp*",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAmwKUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-02T08:14:49.973Z"
+              "WhenOpened": "2025-09-02T08:14:49.973Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -74,11 +75,12 @@
               "Title": "Rectangle.h",
               "DocumentMoniker": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.h",
               "RelativeDocumentMoniker": "LabRob2\\Rectangle.h",
-              "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.h",
-              "RelativeToolTip": "LabRob2\\Rectangle.h",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAkwC8AAAA+AAAAAAAAAA==",
+              "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\Rectangle.h*",
+              "RelativeToolTip": "LabRob2\\Rectangle.h*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwC8AAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-09-02T08:10:51.368Z"
+              "WhenOpened": "2025-09-02T08:10:51.368Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -86,9 +88,9 @@
               "Title": "LabRob2.cpp",
               "DocumentMoniker": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\LabRob2.cpp",
               "RelativeDocumentMoniker": "LabRob2\\LabRob2.cpp",
-              "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\LabRob2.cpp",
-              "RelativeToolTip": "LabRob2\\LabRob2.cpp",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAEMAAAAcAAAAAAAAAA==",
+              "ToolTip": "C:\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\LR1\\LR2\\LabRob2\\LabRob2.cpp*",
+              "RelativeToolTip": "LabRob2\\LabRob2.cpp*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwD0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-02T08:09:55.113Z",
               "EditorCaption": ""

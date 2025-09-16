@@ -31,7 +31,21 @@ public:
 
 	void WhileNotNormal(double& num);
 
-	
+	Rectangle& operator++();
+	Rectangle& operator--();
+
+	Rectangle operator++(int);
+	Rectangle operator--(int);
+
+	operator bool();
+
+	Rectangle operator*(int scalar);
+
+	operator string();
+
+	Rectangle(const string& str);
+
+	friend ostream& operator<<(ostream& out, const Rectangle& r);
 
 };
 
